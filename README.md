@@ -217,9 +217,9 @@ This project represents an independent SEO audit and research-based recommendati
 
 SEO concepts were studied through an online YouTube course before applying them in this project.
 
-- Course: [Add course name]
-- Instructor/Channel: [Add channel name]
-- Link: [Add YouTube URL]
+- Course: SEO Practical Full Course
+- Instructor/Channel: WsCube Tech
+- Link: https://youtu.be/tqL5OOTycMo?si=V473zO4tYmvU7Kx1
 
 ---
 
